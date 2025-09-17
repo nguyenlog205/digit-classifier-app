@@ -1,0 +1,12 @@
+# Bỏ qua môi trường ảo
+venv/
+.venv/
+
+# Bỏ qua file cache của Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Bỏ qua các file cấu hình của IDE
+.vscode/
+.idea/
